@@ -8,6 +8,7 @@ All the greetings are stored in a [JSON file](https://github.com/sharkmu/randgre
 
 ## Contributing
 Contributions are welcome!
+</br>
 You can:
 - Improve the code or design
 - Add new greetings to the [list](https://github.com/sharkmu/randgreet/blob/main/greetings.json)  
