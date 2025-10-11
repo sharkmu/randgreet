@@ -3,6 +3,7 @@
 
 ## About
 Made purely with basic **HTML**, **CSS** and **JavaScript**
+</br>
 All the greetings are stored in a [JSON file](https://github.com/sharkmu/randgreet/blob/main/greetings.json).
 
 ## Contributing
